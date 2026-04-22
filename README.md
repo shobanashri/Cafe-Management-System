@@ -3,6 +3,26 @@
 A full-stack Cafe Management System built using modern technologies to manage cafe operations efficiently.
 
 ---
+## 🏗️ Architecture
+
+This project follows a layered architecture:
+
+* Controller Layer → Handles API requests
+* Service Layer → Business logic
+* Repository Layer → Database interaction
+* Database → MySQL
+
+---
+
+## 📡 API Sample
+
+Example API:
+
+* `POST /api/users/register`
+* `POST /api/users/login`
+* `GET /api/products`
+* `POST /api/orders`
+
 
 ## 🚀 Tech Stack
 
